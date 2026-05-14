@@ -1,0 +1,14 @@
+# LADYS AI — planificateur Laravel (priorité 2)
+# À copier dans la crontab du serveur (Linux/macOS) : crontab -e
+# Remplacez /chemin/absolu/vers/backend par le dossier contenant artisan.
+#
+# Exécution chaque minute (recommandé par Laravel pour schedule:run) :
+# * * * * * cd /chemin/absolu/vers/backend && php artisan schedule:run >> /dev/null 2>&1
+#
+# Tâches planifiées actuelles (voir bootstrap/app.php) :
+#   - ladys:remind-cycles  → tous les jours à 08:00 (rappels cycle)
+#
+# En développement local, vous pouvez lancer à la place (terminal ouvert) :
+#   php artisan schedule:work
+# ou via Composer depuis le dossier backend :
+#   composer schedule:work
